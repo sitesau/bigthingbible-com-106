@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1172,
+  "structure": "umbrella",
+  "slug": "bigthingbible-com-106",
+  "project": "big-things-australia-council-and-approvals-ce6f70456859ab61d742",
+  "parent_t1_ref": "bigthingbible-com-152",
+  "node_role": "feeder",
+  "money_target": "bigthingbible.com.au",
+  "primary_kw": "big things australia council and approvals",
+  "intended_url": "https://aumedia.neocities.org/big-things-australia-council-and-approvals-ce6f70456859ab61d742/",
+  "tier": "T2",
+  "writeback_nonce": "024be2eb6f1af591",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/big-things-australia-before-you-start-239a6556de8f36a6ede802727/",
+      "anchor": "the big things australia before you start overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
